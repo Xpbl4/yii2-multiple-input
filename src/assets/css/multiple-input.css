@@ -1,0 +1,8 @@
+/* the editor row: inputs at the top of the cells, the list rows below */
+.multiple-input-table > thead > tr > th { vertical-align: top; border-bottom-width: 1px; font-weight: normal; }
+.multiple-input-table > thead > tr > th.multiple-input-actions,
+.multiple-input-table > tbody > tr > td:last-child { width: 1%; }
+.multiple-input-table > tbody > tr > td { vertical-align: middle; }
+/* the buttons of a row stay side by side in the narrow last column */
+.multiple-input-table .btn-group { white-space: nowrap; }
+.multiple-input-table .btn-group > .btn { float: none; display: inline-block; }

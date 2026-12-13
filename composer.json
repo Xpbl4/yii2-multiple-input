@@ -1,0 +1,39 @@
+{
+  "name": "xpbl4/yii2-multiple-input",
+  "description": "Yii2 input widget for a list of rows: an editor row adds and updates the rows of an array attribute",
+  "type": "yii2-extension",
+  "keywords": [
+    "yii2",
+    "widget",
+    "multiple input",
+    "tabular input",
+    "conditions"
+  ],
+  "homepage": "https://github.com/Xpbl4/yii2-multiple-input",
+  "license": "BSD-3-Clause",
+  "authors": [
+    {
+      "name": "Serge Mashkov",
+      "email": "xpbl4@motorwars.ru",
+      "homepage": "https://github.com/Xpbl4"
+    }
+  ],
+  "support": {
+    "issues": "https://github.com/Xpbl4/yii2-multiple-input/issues?state=open",
+    "source": "https://github.com/Xpbl4/yii2-multiple-input"
+  },
+  "require": {
+    "yiisoft/yii2": "~2.0.0",
+    "yiisoft/yii2-bootstrap": "~2.0.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "xpbl4\\multipleinput\\": "src"
+    }
+  },
+  "extra": {
+    "branch-alias": {
+      "dev-master": "1.0.x-dev"
+    }
+  }
+}
